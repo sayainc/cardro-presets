@@ -11,6 +11,8 @@ https://github.com/sayainc/cardro-presets/releases/latest/download/card_presets.
 
 버전별 파일과 바뀐 점은 [Releases](https://github.com/sayainc/cardro-presets/releases)에 있습니다.
 
+**카드별 혜택 표: [CARDS.md](CARDS.md)**
+
 ## 앱에 넣는 방법
 
 1. 휴대폰 브라우저에서 위 주소를 열어 파일을 내려받습니다.
