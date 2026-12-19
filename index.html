@@ -21,6 +21,7 @@ a{color:var(--gold)}
 .tools{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
 input[type=search]{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
 .chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+@media (min-width:600px),(hover:hover) and (pointer:fine){.chips{flex-wrap:wrap;overflow-x:visible}}
 .chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:700}
 .count{color:var(--sub);font-size:13px;margin:6px 0}
