@@ -5,6 +5,8 @@
 
 ## 받는 곳
 
+휴대폰으로 보기 좋은 페이지(카드 검색·내려받기 버튼): https://sayainc.github.io/cardro-presets/
+
 항상 최신 파일:
 
 https://github.com/sayainc/cardro-presets/releases/latest/download/card_presets.cardro
